@@ -1,8 +1,13 @@
-<a href="https://juancoloradov.github.io/portfolio/"><img src="assets/banner.svg" alt="Juan David Colorado, product design lead for AI and enterprise software. A design receipt: 9 of 10 preferred the conversational flow, comprehension went from 2 to 8 of 10, handoff from 9 to 6 days; caveat: the tenth user never found prompting." /></a>
+<a href="https://juancoloradov.github.io/portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img alt="[jc_] Juan David Colorado, Senior Product Designer for AI, healthcare and enterprise software, who ships the front-end too. Design receipt: 9 of 10 preferred the conversational flow, comprehension went from 2 to 8 of 10, handoff from 9 to 6 days; caveat: the tenth user never found prompting." src="assets/banner-light.png">
+  </picture>
+</a>
 
 ### Designing clarity into systems that cannot stay simple.
 
-I lead product design for complex software: AI workflows, healthcare platforms, and enterprise tools. I work
+I design complex software: AI workflows, healthcare platforms, and enterprise tools. I work
 close enough to engineering to protect the idea through production, and I write the front-end myself when
 that is what keeps it intact.
 
